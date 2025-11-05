@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop | DigitalHub</title>
+  <link rel="stylesheet" href="shop.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
+
+
+  <link rel="stylesheet" href="./assets/css/shop.css">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+<body>
+<!-- ===== UNIFIED NAVBAR ===== -->
+  <header class="site-navbar">
+    <div class="container">
+      <a href="index.html" class="brand">DigitalHub</a>
+
+      <button class="nav-toggle" aria-label="Open menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav class="nav">
+        <ul class="nav-links">
+          <li><a href="index.html" >Home</a></li>
+          <li><a href="shop.html" class="active">Shop</a></li>
+          <li><a href="categories.html">Categories</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" aria-label="Search"><i class="fa fa-search"></i></button>
+        <a href="cart.html" class="icon-btn"><i class="fa fa-shopping-cart"></i></a>
+        <a href="login.html" class="login-btn">Login</a>
+      </div>
+    </div>
+  </header>
+  <!-- 🛍️ Main Shop Layout -->
+  <main class="shop-container">
+    
+    <!-- 🧱 Sidebar Filters -->
+    <aside class="sidebar">
+      <h3>Filter By</h3>
+
+      <div class="filter-group">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="#">Templates</a></li>
+          <li><a href="#">Icons</a></li>
+          <li><a href="#">Fonts</a></li>
+          <li><a href="#">UI Kits</a></li>
+          <li><a href="#">3D Assets</a></li>
+        </ul>
+      </div>
+
+      <div class="filter-group">
+        <h4>Price</h4>
+        <input type="range" min="0" max="100" value="50" />
+        <p>Max: $50</p>
+      </div>
+
+      <div class="filter-group">
+        <h4>Sort By</h4>
+        <select>
+          <option>Newest</option>
+          <option>Popular</option>
+          <option>Low to High</option>
+          <option>High to Low</option>
+        </select>
+      </div>
+    </aside>
+
+    <!-- 🧩 Product Grid -->
+    <section class="product-area">
+      <h2>Shop Digital Products</h2>
+
+      <div class="product-grid">
+        <!-- Product Card -->
+        <div class="product-card">
+          <img src="https://via.placeholder.com/250x180" alt="Product">
+          <h4>Creative Portfolio Template</h4>
+          <p>$15</p>
+          <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+          <img src="https://via.placeholder.com/250x180" alt="Product">
+          <h4>Icon Pack – Flat Design</h4>
+          <p>$12</p>
+          <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+          <img src="https://via.placeholder.com/250x180" alt="Product">
+          <h4>Modern UI Kit</h4>
+          <p>$20</p>
+          <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+          <img src="https://via.placeholder.com/250x180" alt="Product">
+          <h4>Minimal Resume Template</h4>
+          <p>$10</p>
+          <button>Add to Cart</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+<!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-col">
+        <h4>DigitalHub</h4>
+        <p>Your source for high-quality digital assets.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#">Shop</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <i class="fab fa-facebook-f"></i>
+          <i class="fab fa-twitter"></i>
+          <i class="fab fa-instagram"></i>
+          <i class="fab fa-dribbble"></i>
+        </div>
+      </div>
+    </div>
+    <p class="footer-bottom">© 2025 DigitalHub. All rights reserved.</p>
+  </footer>
+
+  <!-- NAVBAR TOGGLE SCRIPT -->
+  <script>
+    (function () {
+      const toggle = document.querySelector('.nav-toggle');
+      const nav = document.querySelector('.nav');
+      if (!toggle || !nav) return;
+      toggle.addEventListener('click', () => nav.classList.toggle('open'));
+      nav.addEventListener('click', (e) => { if (e.target.tagName === 'A') nav.classList.remove('open'); });
+      const navbar = document.querySelector('.site-navbar');
+      window.addEventListener('scroll', () => { if (window.scrollY > 60) navbar.classList.add('small'); else navbar.classList.remove('small'); });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Categories | DigitalHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
+
+
+  <link
+    rel="stylesheet"
+    href="./assets/css/categories.css"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+  <!-- ===== UNIFIED NAVBAR ===== -->
+  <header class="site-navbar">
+    <div class="container">
+      <a href="index.html" class="brand">DigitalHub</a>
+
+      <button class="nav-toggle" aria-label="Open menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav class="nav">
+        <ul class="nav-links">
+          <li><a href="index.html" >Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="categories.html" class="active">Categories</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" aria-label="Search"><i class="fa fa-search"></i></button>
+        <a href="cart.html" class="icon-btn"><i class="fa fa-shopping-cart"></i></a>
+        <a href="login.html" class="login-btn">Login</a>
+      </div>
+    </div>
+  </header>
+  <!-- 🌈 Categories Section -->
+  <section class="categories-section">
+    <h1>Explore Our Categories</h1>
+    <p>Find the perfect digital assets for your next creative project</p>
+
+    <div class="categories-grid">
+      <div class="category-card">
+        <img src="https://via.placeholder.com/300x200" alt="Templates" />
+        <div class="overlay">
+          <h3>Templates</h3>
+          <a href="shop.html">Browse Now</a>
+        </div>
+      </div>
+
+      <div class="category-card">
+        <img src="https://via.placeholder.com/300x200" alt="Icons" />
+        <div class="overlay">
+          <h3>Icons</h3>
+          <a href="shop.html">Browse Now</a>
+        </div>
+      </div>
+
+      <div class="category-card">
+        <img src="https://via.placeholder.com/300x200" alt="Fonts" />
+        <div class="overlay">
+          <h3>Fonts</h3>
+          <a href="shop.html">Browse Now</a>
+        </div>
+      </div>
+
+      <div class="category-card">
+        <img src="https://via.placeholder.com/300x200" alt="UI Kits" />
+        <div class="overlay">
+          <h3>UI Kits</h3>
+          <a href="shop.html">Browse Now</a>
+        </div>
+      </div>
+
+      <div class="category-card">
+        <img src="https://via.placeholder.com/300x200" alt="3D Assets" />
+        <div class="overlay">
+          <h3>3D Assets</h3>
+          <a href="shop.html">Browse Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+<!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-col">
+        <h4>DigitalHub</h4>
+        <p>Your source for high-quality digital assets.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#">Shop</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <i class="fab fa-facebook-f"></i>
+          <i class="fab fa-twitter"></i>
+          <i class="fab fa-instagram"></i>
+          <i class="fab fa-dribbble"></i>
+        </div>
+      </div>
+    </div>
+    <p class="footer-bottom">© 2025 DigitalHub. All rights reserved.</p>
+  </footer>
+
+  <!-- NAVBAR TOGGLE SCRIPT -->
+  <script>
+    (function () {
+      const toggle = document.querySelector('.nav-toggle');
+      const nav = document.querySelector('.nav');
+      if (!toggle || !nav) return;
+      toggle.addEventListener('click', () => nav.classList.toggle('open'));
+      nav.addEventListener('click', (e) => { if (e.target.tagName === 'A') nav.classList.remove('open'); });
+      const navbar = document.querySelector('.site-navbar');
+      window.addEventListener('scroll', () => { if (window.scrollY > 60) navbar.classList.add('small'); else navbar.classList.remove('small'); });
+    })();
+  </script>
+</body>
+</html>
